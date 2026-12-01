@@ -145,7 +145,7 @@ import "./styles.css";
       
       'Leg Curls': {
         muscles: { hamstrings: 1 },
-        category: 'primary',
+        category: 'accessory',
         movementCategory: 'posterior',
         axialCost: 'low',  // ← Pure isolation, minimal fatigue
         erectorCost: 'low',
